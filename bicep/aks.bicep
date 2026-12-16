@@ -32,3 +32,4 @@ resource aksCluster 'Microsoft.ContainerService/managedClusters@2021-02-01' = {
     }
   }
 }
+
